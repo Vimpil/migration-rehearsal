@@ -8,6 +8,8 @@ Last local run: 26 December 2026, Linux. The current source and tests (80 tests)
 | 8.4 | passed | not run | not run | passed |
 | 8.5 | not run | passed | passed | not run |
 
+The table is about local runs. On GitHub, the workflow ran on 26 December 2026 with all twelve combinations of PHP 8.3, 8.4 and 8.5 with these four servers, and all passed. The run is under the Actions tab.
+
 | Check | Result |
 |---|---|
 | `composer test` | 80 tests pass in the combinations above (MariaDB 10.11.14 and 11.4.13, MySQL 8.0.46 and 8.4.13 with PHP 8.3) |
@@ -47,7 +49,6 @@ Found by trying statements that no test had covered. They are in the README unde
 
 ## Not checked
 
-- GitHub's own machines. The workflow has not run on GitHub. On the current code, one of its jobs (PHP 8.3, MariaDB 11.4) was run in containers with the program `act`. Jobs for PHP 8.4 and 8.5 were run with `act` only on an earlier version that had 54 tests.
 - Tables with spatial columns. Partitions and triggers only by hand, see above.
 - Very large tables. The measurement used 100,000 rows.
 - Use on real work. None is recorded.
