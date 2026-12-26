@@ -1,0 +1,29 @@
+{
+    "name": "vimpil/migration-rehearsal",
+    "description": "Runs a MySQL or MariaDB schema change on a throwaway server and reports what it blocks, breaks and loses.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "ext-pdo_mysql": "*",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "doctrine/migrations": "^3.8",
+        "illuminate/database": "^12.0",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.0"
+    },
+    "suggest": {
+        "illuminate/database": "To rehearse Laravel migration files directly"
+    },
+    "bin": ["bin/rehearse"],
+    "autoload": { "psr-4": { "Rehearsal\\": "src/" } },
+    "autoload-dev": { "psr-4": { "Rehearsal\\Tests\\": "tests/" } },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress",
+        "sabotage": ["Composer\\Config::disableProcessTimeout", "@php tests/sabotage.php"]
+    },
+    "config": { "sort-packages": true }
+}

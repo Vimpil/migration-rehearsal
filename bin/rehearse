@@ -1,0 +1,94 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+use Rehearsal\CannotRehearse;
+use Rehearsal\Finding;
+use Rehearsal\LaravelMigration;
+use Rehearsal\Rehearsal;
+use Rehearsal\Server;
+use Rehearsal\SqlFile;
+
+foreach ([__DIR__ . '/../vendor/autoload.php', __DIR__ . '/../../../autoload.php'] as $autoload) {
+    if (is_file($autoload)) {
+        require $autoload;
+        break;
+    }
+}
+
+$help = <<<'TEXT'
+Runs a schema change on a throwaway server and reports what it does to everybody else.
+
+  rehearse --schema=FILE --migration=FILE [options]
+
+  --schema=FILE        structure before the change: CREATE TABLE statements, or a mysqldump --no-data
+  --migration=FILE     the change: an SQL file, or a Laravel migration (.php)
+  --queries=FILE       queries of the release that is still running. {table.column} becomes an existing value
+  --back=FILE          SQL for the way back. A Laravel migration brings its own down()
+  --rows=5000          invented rows for each table
+  --seed=1             other seed, other rows
+  --sql-mode=MODE      for example --sql-mode= for an old application without strict mode
+  --allow=KIND,...     accept these findings: stops, blocks, breaks, loses, no-return
+  --format=text|json
+  --shared-server      use the server although it holds other databases
+
+Server: REHEARSAL_DSN (mysql:host=127.0.0.1;port=3306), REHEARSAL_USER (root), REHEARSAL_PASSWORD.
+Result: 0 no problem, 1 problems found, 2 the rehearsal was not possible.
+
+TEXT;
+
+$options = getopt('h', ['schema:', 'migration:', 'queries:', 'back:', 'rows:', 'seed:', 'sql-mode:', 'allow:', 'format:', 'shared-server', 'help'], $end);
+$text = static fn (string $name): ?string => is_string($options[$name] ?? null) ? $options[$name] : null;
+
+try {
+    if (isset($options['h']) || isset($options['help']) || $_SERVER['argc'] === 1) {
+        echo $help;
+        exit(0);
+    }
+    $unknown = array_slice($_SERVER['argv'], $end);
+    if ($unknown !== []) {
+        throw new CannotRehearse('Unknown: ' . implode(' ', $unknown) . '. Try --help');
+    }
+    $schema = $text('schema') ?? throw new CannotRehearse('--schema is missing. Try --help');
+    $file = $text('migration') ?? throw new CannotRehearse('--migration is missing. Try --help');
+    $rows = filter_var($text('rows') ?? '5000', FILTER_VALIDATE_INT, ['options' => ['min_range' => 0, 'max_range' => 5_000_000]]);
+    $seed = filter_var($text('seed') ?? '1', FILTER_VALIDATE_INT);
+    if ($rows === false || $seed === false) {
+        throw new CannotRehearse('--rows and --seed must be whole numbers');
+    }
+    $format = $text('format') ?? 'text';
+    if (!in_array($format, ['text', 'json'], true)) {
+        throw new CannotRehearse('--format is text or json');
+    }
+    $allowed = array_values(array_filter(array_map(trim(...), explode(',', $text('allow') ?? ''))));
+    if (($wrong = array_diff($allowed, array_keys(Finding::KINDS))) !== []) {
+        throw new CannotRehearse('--allow does not know: ' . implode(', ', $wrong));
+    }
+    $env = static fn (string $name, string $default): string => ($v = getenv($name)) === false ? $default : $v;
+
+    $isLaravel = str_ends_with($file, '.php');
+    $sql = static fn (string $path): array => array_column(SqlFile::read($path), 'sql');
+    $migration = $isLaravel ? LaravelMigration::statements($file) : $sql($file);
+    $back = match (true) {
+        $text('back') !== null => $sql((string) $text('back')),
+        $isLaravel => LaravelMigration::statements($file, 'down'),
+        default => [],
+    };
+    $structure = SqlFile::read($schema);
+    $queries = $text('queries') === null ? [] : SqlFile::read((string) $text('queries'));
+
+    $server = new Server($env('REHEARSAL_DSN', 'mysql:host=127.0.0.1;port=3306'), $env('REHEARSAL_USER', 'root'), $env('REHEARSAL_PASSWORD', ''), $text('sql-mode'));
+    if (!isset($options['shared-server'])) {
+        $server->refuseUnlessEmpty();
+    }
+    $report = (new Rehearsal($server, $rows, $seed))->run($structure, $migration, $queries, $back);
+
+    echo $format === 'json'
+        ? json_encode($report, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR) . "\n"
+        : $report->text($allowed);
+    exit($report->problems($allowed) === [] ? 0 : 1);
+} catch (CannotRehearse $e) {
+    fwrite(STDERR, $e->getMessage() . "\n");
+    exit(2);
+}

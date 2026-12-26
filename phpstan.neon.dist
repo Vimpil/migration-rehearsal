@@ -1,0 +1,3 @@
+parameters:
+    level: 8
+    paths: [src, tests, experiments, bin/rehearse]

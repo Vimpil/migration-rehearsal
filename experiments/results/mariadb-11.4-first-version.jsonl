@@ -1,0 +1,75 @@
+{"server":"MariaDB 11.4.13","change":"add a nullable column","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7,"longest_wait_ms":3.5,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"add a nullable column","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":8.1,"longest_wait_ms":6.3,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a nullable column","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.8,"longest_wait_ms":4.8,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"add a column with a default","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.9,"longest_wait_ms":4.7,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"add a column with a default","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.6,"longest_wait_ms":5.3,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a column with a default","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":8.5,"longest_wait_ms":6.6,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a column in the middle","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.8,"longest_wait_ms":6.2,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a column in the middle","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":5.1,"longest_wait_ms":2.6,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a column in the middle","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":8.2,"longest_wait_ms":6.5,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a stored generated column","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":485.4,"longest_wait_ms":5.5,"writes_during":324}
+{"server":"MariaDB 11.4.13","change":"add a stored generated column","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":483.5,"longest_wait_ms":11.6,"writes_during":302}
+{"server":"MariaDB 11.4.13","change":"add a stored generated column","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":381,"longest_wait_ms":11,"writes_during":245}
+{"server":"MariaDB 11.4.13","change":"drop a column","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":14.2,"longest_wait_ms":10.5,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"drop a column","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.1,"longest_wait_ms":5.2,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"drop a column","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.8,"longest_wait_ms":6.3,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"rename a column","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.1,"longest_wait_ms":5,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"rename a column","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":6.9,"longest_wait_ms":4.2,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"rename a column","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":5.8,"longest_wait_ms":3.6,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"change a default","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":5.9,"longest_wait_ms":1.7,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"change a default","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.4,"longest_wait_ms":2.5,"writes_during":3}
+{"server":"MariaDB 11.4.13","change":"change a default","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":4.9,"longest_wait_ms":2.4,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(50) to 60","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7,"longest_wait_ms":4.6,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(50) to 60","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":12.2,"longest_wait_ms":9.9,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(50) to 60","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":11,"longest_wait_ms":8.8,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(50) to 100","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":357.7,"longest_wait_ms":10.9,"writes_during":226}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(50) to 100","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":352.4,"longest_wait_ms":6.7,"writes_during":226}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(50) to 100","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":437.8,"longest_wait_ms":13.7,"writes_during":281}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(100) to 200","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":8.9,"longest_wait_ms":7.9,"writes_during":0}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(100) to 200","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":7.2,"longest_wait_ms":5,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"lengthen VARCHAR(100) to 200","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":9.4,"longest_wait_ms":6.9,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"shorten VARCHAR(100) to 90","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":494,"longest_wait_ms":11.9,"writes_during":312}
+{"server":"MariaDB 11.4.13","change":"shorten VARCHAR(100) to 90","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":372.9,"longest_wait_ms":15.5,"writes_during":223}
+{"server":"MariaDB 11.4.13","change":"shorten VARCHAR(100) to 90","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":375.5,"longest_wait_ms":24.1,"writes_during":208}
+{"server":"MariaDB 11.4.13","change":"INT to BIGINT","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":390.5,"longest_wait_ms":8.8,"writes_during":243}
+{"server":"MariaDB 11.4.13","change":"INT to BIGINT","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":412.5,"longest_wait_ms":10.3,"writes_during":258}
+{"server":"MariaDB 11.4.13","change":"INT to BIGINT","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":376.2,"longest_wait_ms":16.3,"writes_during":227}
+{"server":"MariaDB 11.4.13","change":"more decimals","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":455.9,"longest_wait_ms":24.8,"writes_during":279}
+{"server":"MariaDB 11.4.13","change":"more decimals","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":358.6,"longest_wait_ms":12.5,"writes_during":211}
+{"server":"MariaDB 11.4.13","change":"more decimals","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":440.7,"longest_wait_ms":12.1,"writes_during":284}
+{"server":"MariaDB 11.4.13","change":"NULL to NOT NULL","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":169.4,"longest_wait_ms":13.8,"writes_during":92}
+{"server":"MariaDB 11.4.13","change":"NULL to NOT NULL","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":166.1,"longest_wait_ms":17.4,"writes_during":87}
+{"server":"MariaDB 11.4.13","change":"NULL to NOT NULL","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":140.6,"longest_wait_ms":8.1,"writes_during":80}
+{"server":"MariaDB 11.4.13","change":"NOT NULL to NULL","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":140.6,"longest_wait_ms":10,"writes_during":75}
+{"server":"MariaDB 11.4.13","change":"NOT NULL to NULL","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":157.1,"longest_wait_ms":9.6,"writes_during":85}
+{"server":"MariaDB 11.4.13","change":"NOT NULL to NULL","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":170.7,"longest_wait_ms":7.7,"writes_during":93}
+{"server":"MariaDB 11.4.13","change":"add a value at the end of an ENUM","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":4.3,"longest_wait_ms":2.6,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a value at the end of an ENUM","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":5,"longest_wait_ms":2.2,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"add a value at the end of an ENUM","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":4.1,"longest_wait_ms":1.9,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a value in the middle of an ENUM","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":424.6,"longest_wait_ms":10.8,"writes_during":256}
+{"server":"MariaDB 11.4.13","change":"add a value in the middle of an ENUM","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":416.9,"longest_wait_ms":12.8,"writes_during":261}
+{"server":"MariaDB 11.4.13","change":"add a value in the middle of an ENUM","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":347.6,"longest_wait_ms":6.1,"writes_during":223}
+{"server":"MariaDB 11.4.13","change":"add an index","rows":100000,"run":1,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":68.3,"longest_wait_ms":16.8,"writes_during":34}
+{"server":"MariaDB 11.4.13","change":"add an index","rows":100000,"run":2,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":58.8,"longest_wait_ms":8.3,"writes_during":30}
+{"server":"MariaDB 11.4.13","change":"add an index","rows":100000,"run":3,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":67.9,"longest_wait_ms":6.2,"writes_during":42}
+{"server":"MariaDB 11.4.13","change":"add a unique index","rows":100000,"run":1,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":101.3,"longest_wait_ms":7.3,"writes_during":57}
+{"server":"MariaDB 11.4.13","change":"add a unique index","rows":100000,"run":2,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":78.9,"longest_wait_ms":8.4,"writes_during":42}
+{"server":"MariaDB 11.4.13","change":"add a unique index","rows":100000,"run":3,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":86.4,"longest_wait_ms":5.3,"writes_during":51}
+{"server":"MariaDB 11.4.13","change":"add a fulltext index","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":418,"longest_wait_ms":416.5,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a fulltext index","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":414.2,"longest_wait_ms":411.6,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"add a fulltext index","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":472.1,"longest_wait_ms":469.6,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"drop an index","rows":100000,"run":1,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":3.7,"longest_wait_ms":0.7,"writes_during":2}
+{"server":"MariaDB 11.4.13","change":"drop an index","rows":100000,"run":2,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":3,"longest_wait_ms":1.1,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"drop an index","rows":100000,"run":3,"said":"ALGORITHM=NOCOPY, LOCK=NONE","says_writes_go_on":true,"took_ms":3,"longest_wait_ms":1.5,"writes_during":1}
+{"server":"MariaDB 11.4.13","change":"add a foreign key","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":544.5,"longest_wait_ms":14.7,"writes_during":345}
+{"server":"MariaDB 11.4.13","change":"add a foreign key","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":567.4,"longest_wait_ms":10.4,"writes_during":365}
+{"server":"MariaDB 11.4.13","change":"add a foreign key","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":471.6,"longest_wait_ms":11.1,"writes_during":305}
+{"server":"MariaDB 11.4.13","change":"change the character set","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":403.4,"longest_wait_ms":10.1,"writes_during":248}
+{"server":"MariaDB 11.4.13","change":"change the character set","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":500.3,"longest_wait_ms":6.7,"writes_during":321}
+{"server":"MariaDB 11.4.13","change":"change the character set","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":453.2,"longest_wait_ms":9,"writes_during":289}
+{"server":"MariaDB 11.4.13","change":"change the primary key","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":183.5,"longest_wait_ms":14.9,"writes_during":102}
+{"server":"MariaDB 11.4.13","change":"change the primary key","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":173.7,"longest_wait_ms":9.5,"writes_during":97}
+{"server":"MariaDB 11.4.13","change":"change the primary key","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":180.4,"longest_wait_ms":14.9,"writes_during":93}
+{"server":"MariaDB 11.4.13","change":"write the table again","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":146.7,"longest_wait_ms":12.1,"writes_during":76}
+{"server":"MariaDB 11.4.13","change":"write the table again","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":131.9,"longest_wait_ms":10.5,"writes_during":80}
+{"server":"MariaDB 11.4.13","change":"write the table again","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":162.9,"longest_wait_ms":8.4,"writes_during":95}

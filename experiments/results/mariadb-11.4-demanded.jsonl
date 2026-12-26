@@ -1,0 +1,3 @@
+{"server":"MariaDB 11.4.13","change":"add a fulltext index, ALGORITHM=COPY, LOCK=NONE demanded","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":731.2,"longest_wait_ms":15.2,"writes_during":467}
+{"server":"MariaDB 11.4.13","change":"add a fulltext index, ALGORITHM=COPY, LOCK=NONE demanded","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":766.8,"longest_wait_ms":14.5,"writes_during":479}
+{"server":"MariaDB 11.4.13","change":"add a fulltext index, ALGORITHM=COPY, LOCK=NONE demanded","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=NONE","says_writes_go_on":true,"took_ms":876.4,"longest_wait_ms":46.8,"writes_during":533}

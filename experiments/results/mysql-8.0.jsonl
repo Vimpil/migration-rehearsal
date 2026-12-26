@@ -1,0 +1,75 @@
+{"server":"MySQL 8.0.46","change":"add a nullable column","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":13.9,"longest_wait_ms":13.4,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a nullable column","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":21.8,"longest_wait_ms":20.6,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a nullable column","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":19.2,"longest_wait_ms":18.5,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a column with a default","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":17.4,"longest_wait_ms":16.6,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a column with a default","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":16.7,"longest_wait_ms":15.9,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a column with a default","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":20.5,"longest_wait_ms":19.2,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"add a column in the middle","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":18.4,"longest_wait_ms":17.9,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a column in the middle","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":20.1,"longest_wait_ms":19.9,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a column in the middle","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":19.3,"longest_wait_ms":18.6,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a stored generated column","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":857.9,"longest_wait_ms":855.6,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"add a stored generated column","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":724.7,"longest_wait_ms":723.4,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"add a stored generated column","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":728.3,"longest_wait_ms":727.1,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"drop a column","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":17.9,"longest_wait_ms":17.5,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"drop a column","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":18.3,"longest_wait_ms":16.7,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"drop a column","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":19.2,"longest_wait_ms":18.2,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"rename a column","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":18.2,"longest_wait_ms":16.5,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"rename a column","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":19.9,"longest_wait_ms":18.9,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"rename a column","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":17,"longest_wait_ms":16.2,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"change a default","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":5.8,"longest_wait_ms":3.7,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"change a default","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":10.2,"longest_wait_ms":8.8,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"change a default","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":3.9,"longest_wait_ms":2.4,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(50) to 60","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":5.3,"longest_wait_ms":4.8,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(50) to 60","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":6.7,"longest_wait_ms":5.9,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(50) to 60","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":5.1,"longest_wait_ms":4.3,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(50) to 100","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":734,"longest_wait_ms":733.4,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(50) to 100","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":770,"longest_wait_ms":768.8,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(50) to 100","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":736.6,"longest_wait_ms":735.1,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(100) to 200","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":9.3,"longest_wait_ms":9.3,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(100) to 200","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":4.9,"longest_wait_ms":4,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"lengthen VARCHAR(100) to 200","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":6.1,"longest_wait_ms":5.1,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"shorten VARCHAR(100) to 90","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":718.2,"longest_wait_ms":717.3,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"shorten VARCHAR(100) to 90","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":738.1,"longest_wait_ms":737.5,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"shorten VARCHAR(100) to 90","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":665.7,"longest_wait_ms":665.5,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"INT to BIGINT","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":701.2,"longest_wait_ms":699.5,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"INT to BIGINT","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":762.6,"longest_wait_ms":762.3,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"INT to BIGINT","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":684.9,"longest_wait_ms":684.3,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"more decimals","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":721.8,"longest_wait_ms":720.9,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"more decimals","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":817.9,"longest_wait_ms":817.3,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"more decimals","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":735.1,"longest_wait_ms":734.2,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"NULL to NOT NULL","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":723.3,"longest_wait_ms":84.3,"writes_during":389}
+{"server":"MySQL 8.0.46","change":"NULL to NOT NULL","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":601.1,"longest_wait_ms":38.4,"writes_during":369}
+{"server":"MySQL 8.0.46","change":"NULL to NOT NULL","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":632.5,"longest_wait_ms":39.2,"writes_during":379}
+{"server":"MySQL 8.0.46","change":"NOT NULL to NULL","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":645.2,"longest_wait_ms":33.7,"writes_during":402}
+{"server":"MySQL 8.0.46","change":"NOT NULL to NULL","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":693.2,"longest_wait_ms":34.7,"writes_during":428}
+{"server":"MySQL 8.0.46","change":"NOT NULL to NULL","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":691.1,"longest_wait_ms":38.5,"writes_during":414}
+{"server":"MySQL 8.0.46","change":"add a value at the end of an ENUM","rows":100000,"run":1,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":5.5,"longest_wait_ms":3.9,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"add a value at the end of an ENUM","rows":100000,"run":2,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":5.7,"longest_wait_ms":4.7,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a value at the end of an ENUM","rows":100000,"run":3,"said":"ALGORITHM=INSTANT","says_writes_go_on":true,"took_ms":6,"longest_wait_ms":4.5,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"add a value in the middle of an ENUM","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":692.6,"longest_wait_ms":692,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a value in the middle of an ENUM","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":630.1,"longest_wait_ms":629.8,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a value in the middle of an ENUM","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":776.2,"longest_wait_ms":774.3,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"add an index","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":102.8,"longest_wait_ms":5.1,"writes_during":64}
+{"server":"MySQL 8.0.46","change":"add an index","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":102.9,"longest_wait_ms":4.6,"writes_during":66}
+{"server":"MySQL 8.0.46","change":"add an index","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":136.9,"longest_wait_ms":6.7,"writes_during":85}
+{"server":"MySQL 8.0.46","change":"add a unique index","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":159.3,"longest_wait_ms":4.7,"writes_during":104}
+{"server":"MySQL 8.0.46","change":"add a unique index","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":158.4,"longest_wait_ms":6.4,"writes_during":103}
+{"server":"MySQL 8.0.46","change":"add a unique index","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":174.3,"longest_wait_ms":7.7,"writes_during":109}
+{"server":"MySQL 8.0.46","change":"add a fulltext index","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=SHARED","says_writes_go_on":false,"took_ms":1103.9,"longest_wait_ms":1102.6,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"add a fulltext index","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=SHARED","says_writes_go_on":false,"took_ms":1177.3,"longest_wait_ms":1176.5,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a fulltext index","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=SHARED","says_writes_go_on":false,"took_ms":1032.2,"longest_wait_ms":1030.5,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"drop an index","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":8.6,"longest_wait_ms":7.5,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"drop an index","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":6.7,"longest_wait_ms":5.4,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"drop an index","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":4.9,"longest_wait_ms":4.4,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a foreign key","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":1005.1,"longest_wait_ms":1004.5,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a foreign key","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":1030.9,"longest_wait_ms":1030.2,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"add a foreign key","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":957.7,"longest_wait_ms":956.6,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"change the character set","rows":100000,"run":1,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":721.8,"longest_wait_ms":720.9,"writes_during":0}
+{"server":"MySQL 8.0.46","change":"change the character set","rows":100000,"run":2,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":575.6,"longest_wait_ms":574.2,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"change the character set","rows":100000,"run":3,"said":"ALGORITHM=COPY, LOCK=SHARED","says_writes_go_on":false,"took_ms":559.7,"longest_wait_ms":558.5,"writes_during":1}
+{"server":"MySQL 8.0.46","change":"change the primary key","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":511,"longest_wait_ms":32.2,"writes_during":313}
+{"server":"MySQL 8.0.46","change":"change the primary key","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":608.7,"longest_wait_ms":33.4,"writes_during":380}
+{"server":"MySQL 8.0.46","change":"change the primary key","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":596,"longest_wait_ms":39.2,"writes_during":363}
+{"server":"MySQL 8.0.46","change":"write the table again","rows":100000,"run":1,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":553.8,"longest_wait_ms":41.1,"writes_during":337}
+{"server":"MySQL 8.0.46","change":"write the table again","rows":100000,"run":2,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":551.8,"longest_wait_ms":42.1,"writes_during":340}
+{"server":"MySQL 8.0.46","change":"write the table again","rows":100000,"run":3,"said":"ALGORITHM=INPLACE, LOCK=NONE","says_writes_go_on":true,"took_ms":564.9,"longest_wait_ms":37.8,"writes_during":353}

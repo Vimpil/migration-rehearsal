@@ -1,0 +1,34 @@
+# Rehearses the migrations that a pull request adds. Copy to .github/workflows/ and change the paths.
+name: migrations
+on:
+  pull_request:
+    paths: ["database/migrations/**"]
+permissions:
+  contents: read
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      database:
+        image: mysql:8.4 # the same version as in production, because the answers differ
+        env: { MYSQL_ROOT_PASSWORD: root }
+        ports: ["3306:3306"]
+        options: --health-cmd "mysqladmin ping -proot" --health-interval 2s --health-retries 30
+    env:
+      REHEARSAL_PASSWORD: root
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: "8.3", extensions: pdo_mysql, coverage: none }
+      - run: composer install --no-interaction --no-progress
+      - name: Rehearse every new migration on the structure and with the queries of the main branch
+        run: |
+          git show "origin/$GITHUB_BASE_REF:database/schema.sql" > /tmp/schema.sql
+          git show "origin/$GITHUB_BASE_REF:database/queries.sql" > /tmp/queries.sql
+          result=0
+          while read -r migration; do
+            vendor/bin/rehearse --schema=/tmp/schema.sql --queries=/tmp/queries.sql --migration="$migration" || result=1
+          done < <(git diff --name-only --diff-filter=A "origin/$GITHUB_BASE_REF...HEAD" -- database/migrations)
+          exit $result
