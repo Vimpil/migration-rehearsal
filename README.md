@@ -182,7 +182,3 @@ What was checked, and what was not: [docs/VERIFICATION.md](docs/VERIFICATION.md)
 The example database and its rows are synthetic, written for this project. The behaviour of the servers is described in the [MySQL manual on online DDL](https://dev.mysql.com/doc/refman/8.4/en/innodb-online-ddl-operations.html) and the [MariaDB documentation on ALTER TABLE](https://mariadb.com/docs/server/reference/sql-statements/data-definition/alter/alter-table).
 
 [MIT license](LICENSE)
-
-## License
-
-[MIT](LICENSE)
