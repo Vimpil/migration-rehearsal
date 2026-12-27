@@ -1,5 +1,7 @@
 # Migration rehearsal
 
+[![tests](https://github.com/Vimpil/migration-rehearsal/actions/workflows/tests.yml/badge.svg)](https://github.com/Vimpil/migration-rehearsal/actions/workflows/tests.yml)
+
 Runs a MySQL or MariaDB schema change on a throwaway server and tells you, before production does:
 
 - **blocks**: will other sessions have to wait while it runs?
